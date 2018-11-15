@@ -10,6 +10,7 @@ Episode that have gotten code so far
 
 
 [[Episodes/2011001.md]]
+[Episodes/2011001.md]
 
 
 [Test](Foo)
