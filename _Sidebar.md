@@ -1,1 +1,1 @@
-[Foo]
+[link](Foo)
